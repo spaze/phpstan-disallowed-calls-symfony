@@ -1,0 +1,8 @@
+parameters:
+	disallowedFunctionCalls:
+		-
+			function: 'dump()'
+			message: 'use a logger instead'
+		-
+			function: 'dd()'
+			message: 'use a logger instead'
